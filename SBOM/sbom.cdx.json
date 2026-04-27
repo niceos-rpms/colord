@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.freedesktop.org/software/colord/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "colord",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "colord"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.4.8-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2a8b3f13fbc299011d12ee65117513dcd4b18348501baa20c3ebfc0df4abd6bc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7ee7b9b12919ba08c14b9993aa5affe04420e2be79cf5d4151ff3b44de1fb95a"
+        }
+      ],
+      "purl": "pkg:rpm/colord@1.4.8-1",
+      "type": "library",
+      "version": "1.4.8-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "21500bd68975312a7f0f3ce6019d9f75f42aacaa75ca7115ec720b5445406896"
+        }
+      ],
+      "name": "colord-1.4.8.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.freedesktop.org/software/colord/releases/colord-1.4.8.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "colord-1.4.8.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.freedesktop.org/software/colord/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "colord",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "colord"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.4.8-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2a8b3f13fbc299011d12ee65117513dcd4b18348501baa20c3ebfc0df4abd6bc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7ee7b9b12919ba08c14b9993aa5affe04420e2be79cf5d4151ff3b44de1fb95a"
+        }
+      ],
+      "purl": "pkg:rpm/colord@1.4.8-1",
+      "type": "library",
+      "version": "1.4.8-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

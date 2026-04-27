@@ -1,0 +1,127 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:colord:colord:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "color-filesystem",
+      "docbook5-style-xsl",
+      "gettext",
+      "gobject-introspection-devel",
+      "gtk-doc",
+      "libxslt",
+      "meson",
+      "pkgconfig(dbus-1)",
+      "pkgconfig(gio-unix-2.0)",
+      "pkgconfig(gudev-1.0)",
+      "pkgconfig(gusb) >= 0.2.7",
+      "pkgconfig(lcms2) >= 2.6",
+      "pkgconfig(libsystemd)",
+      "pkgconfig(polkit-gobject-1) >= 0.103",
+      "pkgconfig(sqlite3)",
+      "pkgconfig(systemd)",
+      "systemd",
+      "systemd-rpm-macros",
+      "vala"
+    ],
+    "Obsoletes": [
+      "colord < 0.1.27-3",
+      "colorhug-client-devel <= 0.1.13",
+      "shared-color-profiles <= 0.1.6-2",
+      "shared-color-profiles-extra <= 0.1.6-2"
+    ],
+    "Provides": [
+      "shared-color-profiles",
+      "shared-color-profiles-extra"
+    ],
+    "Requires": [
+      "color-filesystem",
+      "colord = 1.4.8-1",
+      "colord-libs(x86-64) = 1.4.8-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/colord@1.4.8-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "7ee7b9b12919ba08c14b9993aa5affe04420e2be79cf5d4151ff3b44de1fb95a",
+  "metadata_format": 2,
+  "package_dir": "colord",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/colord.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "colord-1.4.8.tar.xz",
+        "gost12": "eb061eb72d8d4bd5f4f69d0ffff21babe7ef5c66b37d0d254e43d5577444b584",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "colord-1.4.8.tar.xz",
+        "remote_url": "https://www.freedesktop.org/software/colord/releases/colord-1.4.8.tar.xz",
+        "sha256": "21500bd68975312a7f0f3ce6019d9f75f42aacaa75ca7115ec720b5445406896",
+        "size": 1916884,
+        "token": "https://www.freedesktop.org/software/colord/releases/colord-1.4.8.tar.xz",
+        "wanted": "colord-1.4.8.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.4.8-1",
+    "gost12": "83df74e1afd7aa3ad1867872c336e986f9e774ac957be3e4edcceafccd1de9fe",
+    "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+    "name_tag": "colord",
+    "preprocessed_sha256": "c12feb0dc103db549f7af89c1e19da7dc2381a3c96b2ed201178589b2c945a31",
+    "release": "1",
+    "sha256": "2a8b3f13fbc299011d12ee65117513dcd4b18348501baa20c3ebfc0df4abd6bc",
+    "summary": "Color daemon",
+    "url": "https://www.freedesktop.org/software/colord/",
+    "version": "1.4.8"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.freedesktop.org"
+    ]
+  }
+}

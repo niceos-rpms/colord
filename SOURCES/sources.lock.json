@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "colord-1.4.8.tar.xz",
+      "gost12": "eb061eb72d8d4bd5f4f69d0ffff21babe7ef5c66b37d0d254e43d5577444b584",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "colord-1.4.8.tar.xz",
+      "remote_url": "https://www.freedesktop.org/software/colord/releases/colord-1.4.8.tar.xz",
+      "sha256": "21500bd68975312a7f0f3ce6019d9f75f42aacaa75ca7115ec720b5445406896",
+      "size": 1916884,
+      "token": "https://www.freedesktop.org/software/colord/releases/colord-1.4.8.tar.xz",
+      "wanted": "colord-1.4.8.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "colord",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.4.8-1",
+    "name": "colord",
+    "release": "1",
+    "version": "1.4.8"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "colord.spec",
+    "gost12": "83df74e1afd7aa3ad1867872c336e986f9e774ac957be3e4edcceafccd1de9fe",
+    "preprocessed_sha256": "c12feb0dc103db549f7af89c1e19da7dc2381a3c96b2ed201178589b2c945a31",
+    "sha256": "2a8b3f13fbc299011d12ee65117513dcd4b18348501baa20c3ebfc0df4abd6bc"
+  }
+}
